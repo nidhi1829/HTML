@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <style>
+        body{
+            background-color: #414141;
+            color: #ffff;
+        }
+    </style>
+</head>
+<body>
+    <h1>Forms in HTML!</h1>
+    <form action="" method="get" accept-charset="utf-8" autocomplete="off">
+        <label for="fname">First Name: </label>
+        <input type="text" placeholder="First name" name="" value="Nidhi" id="fname">
+        <br/>
+        <br/>
+        
+        <label for="fpass"> Password: </label>
+        <input type="password" placeholder="Password..." name="Password" id="">
+        <input type="week" name="" id="">
+
+        <input type="email" name="" id="">
+
+        <input type="reset" value="reset">
+        <br/>
+        <br/>
+
+        <select name="editors" id="">
+            <option value="Nidhi">Nidhi</option>
+            <option value="Saloni">Saloni</option>
+            <option value="Kanchan">Kanchan</option>
+            <option value="Manish">Manish</option>
+        </select>
+        <select name="" id="">
+            <option value="Khandelwal">Khandelwal</option>
+        </select>
+        <br/>
+        <br/>
+
+        <label for="flabel">DataList: </label>
+        <input list="editors" name="editors" >
+        <datalist id="editors">
+            <option value="Nidhi">Nidhi</option>
+            <option value="Saloni">Saloni</option>
+            <option value="Kanchan">Kanchan</option>
+            <option value="Manish">Manish</option>
+        </datalist>
+        <br/>
+        <br/>
+
+        <input type="hidden" name="">
+        
+        <button type="submit">Submit</button><br/>
+
+        <label for="N">Nidhi</label>
+        <input type="checkbox" name="Nidhi" id="N" checked>
+        <label for="S">Khandelwal</label>
+        <input type="checkbox" name="Saloni" id="S">
+        <br/>
+        <br/>
+
+        <label for="head">Head</label>
+        <input type="color" id="head" name="head" value="#e66465"/>
+        <label for="tail">Tail</label>
+        <input type="color" id="tail;" name="tail" value="#414141" />
+        <br/>
+        <br/>
+
+        <label for="Me">Date:</label>
+        <input type="date" name="" id="Me" min="2012-12-06" max="2025-06-05">
+        <br/>
+        <br/>
+        
+        <label for="Me">Date:</label>
+        <input type="datetime-local" name="" id="Me" min="2012-12-06" max="2025-06-05">
+        <br/>
+        <br/>
+        
+        <label for="Me1">Email:</label>
+        <input type="email" name="" id="Me1" placeholder="Enter ur email" maxlength="50" minlength="1" pattern=".+@gmail.com" multiple >
+        <br/>
+        <br/>
+
+        <label for="Nidhu"></label>
+        <input type="file" name="File" id="Nidhu">
+        <br/>
+        <br/>
+
+        <input type="month" name="" id="">
+        <br/>
+        <br/>
+
+        <input type="radio" name="Nidhi" id="">
+        <input type="radio" name="Nidhi" id="">
+        <input type="range" name="" id="" min="1" max="12">
+
+        <label for="Nidh">Search</label>
+        <input type="search" name="Search" id="Nidh">
+        <br/>
+        <br/>
+        <input type="search" name="" id="">
+
+        <input type="tel" name="" id="">
+        
+    </form>
+
+</body>
+</html>
